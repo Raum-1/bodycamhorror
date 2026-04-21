@@ -1,3 +1,3 @@
 # bodycamhorror
 
-A git for unreal engine horror project.
+A git repository for an Unreal Engine horror project.
